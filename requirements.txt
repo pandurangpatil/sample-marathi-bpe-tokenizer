@@ -1,0 +1,31 @@
+# Core dependencies for Marathi BPE Tokenizer
+# These are required for the basic tokenizer functionality
+
+# Text processing - REQUIRED
+regex>=2023.8.8          # For Unicode grapheme segmentation (\X pattern)
+tqdm>=4.66.1             # Progress bars for training
+
+# HuggingFace integration - REQUIRED for upload script
+huggingface-hub>=0.20.0  # Upload tokenizer to HuggingFace Hub
+
+# Gradio interface - REQUIRED for demo app
+gradio>=4.0.0            # Interactive web interface
+
+# ============================================================
+# Optional dependencies (install as needed)
+# ============================================================
+
+# Data processing & analysis
+numpy>=1.26.0            # For frequency counting and statistics
+pandas>=2.1.0            # To inspect merge frequency tables
+
+# Text normalization
+ftfy>=6.1.1              # Fixes weird Unicode text (great for web-scraped corpora)
+
+# Visualization & debugging
+matplotlib>=3.8.0        # For visualizing token frequency distributions
+
+# Advanced integrations
+sentencepiece>=0.2.0     # Compare BPE results with SentencePiece
+transformers>=4.44.0     # Integration with HuggingFace transformers
+tokenizers>=0.19.0       # Official HuggingFace tokenizers library

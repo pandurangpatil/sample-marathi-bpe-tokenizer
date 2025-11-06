@@ -1,0 +1,11 @@
+{
+  "model_type": "BPE",
+  "language": "Marathi (mr)",
+  "script": "Devanagari",
+  "num_merges": 4000,
+  "vocab_size": 4845,
+  "base_vocab_size": 845,
+  "compression_ratio_grapheme": 2.840057852476186,
+  "compression_ratio_byte": 12.297291905640616,
+  "training_corpus_size": 92627
+}
